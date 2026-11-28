@@ -83,15 +83,15 @@ Serve Python 3: se non è installato, al primo avvio il programma propone di ins
 Se compare "LaunchMac.command è danneggiato e non può essere aperto" oppure "non hai i privilegi di accesso adeguati", il file non è rotto: macOS blocca gli script scaricati da internet. Per sbloccarlo, una volta sola:
 
 1. Apri il **Terminale** (Applicazioni → Utility → Terminale)
-2. Scrivi `xattr -cr ` con uno spazio finale, trascina dentro la cartella **nasdaq-historical-data-downloader-1.0** e premi **Invio**
+2. Scrivi `xattr -cr ` con uno spazio finale, trascina dentro la cartella **Nadaq Historical Data Downloader** e premi **Invio**
 3. Scrivi `chmod +x ` con uno spazio finale, trascina dentro il file **LaunchMac.command** e premi **Invio**
 4. Rifai doppio clic su `LaunchMac.command`
 
 I comandi risulteranno simili a questi:
 
 ```bash
-xattr -cr "/Users/tuonome/Downloads/nasdaq-historical-data-downloader-1.0"
-chmod +x "/Users/tuonome/Downloads/nasdaq-historical-data-downloader-1.0/LaunchMac.command"
+xattr -cr "/Users/tuonome/Downloads/Nadaq Historical Data Downloader"
+chmod +x "/Users/tuonome/Downloads/Nadaq Historical Data Downloader/LaunchMac.command"
 ```
 
 `xattr -cr` rimuove l'attributo di "quarantena" che macOS aggiunge ai download; `chmod +x` rende il file eseguibile. Nessuno dei due modifica il contenuto dei file o le impostazioni di sicurezza del Mac.
